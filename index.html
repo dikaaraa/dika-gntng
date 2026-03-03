@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dikaraa.// -</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  
+  <style>
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1e0533 0%, #2a0a5e 30%, #0a3d5e 70%, #003d4d 100%);
+      color: #f0f0ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 20%, rgba(168, 85, 247, 0.12) 0%, transparent 50%),
+                  radial-gradient(circle at 70% 80%, rgba(0, 255, 255, 0.08) 0%, transparent 60%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .card {
+      background: rgba(30, 20, 60, 0.45);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(168, 85, 247, 0.18);
+      border-radius: 24px;
+      padding: 48px 36px;
+      max-width: 460px;
+      width: 92%;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5),
+                  0 0 40px rgba(168, 85, 247, 0.15);
+      position: relative;
+      z-index: 1;
+      transition: all 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6),
+                  0 0 60px rgba(0, 255, 255, 0.2);
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      margin: 0 0 12px;
+      background: linear-gradient(90deg, #c084fc, #a78bfa, #60a5fa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .subtitle {
+      color: #d1d5ff;
+      margin-bottom: 40px;
+      font-size: 1.15rem;
+      opacity: 0.9;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      margin: 24px 0;
+      font-size: 1.2rem;
+      transition: all 0.3s;
+    }
+
+    .contact-item:hover {
+      transform: translateX(6px);
+    }
+
+    .icon {
+      font-size: 2rem;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, rgba(168, 85, 247, 0.25), rgba(0, 255, 255, 0.15));
+      color: #e0d7ff;
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      transition: all 0.4s;
+    }
+
+    .contact-item:hover .icon {
+      transform: scale(1.12) rotate(8deg);
+      background: linear-gradient(135deg, rgba(168, 85, 247, 0.45), rgba(0, 255, 255, 0.35));
+      box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+    }
+
+    a {
+      color: #e0d7ff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      color: #c084fc;
+      text-shadow: 0 0 10px rgba(192, 132, 252, 0.6);
+    }
+
+    .social-icons {
+      margin-top: 48px;
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+    }
+
+    .social-btn {
+      font-size: 2.6rem;
+      transition: all 0.4s;
+    }
+
+    .social-btn:hover {
+      transform: translateY(-8px) scale(1.15);
+      filter: drop-shadow(0 10px 15px rgba(0,0,0,0.5));
+    }
+
+    .tiktok { color: #ff0050; text-shadow: 0 0 12px #ff005066; }
+    .instagram { 
+      color: transparent;
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+      -webkit-background-clip: text;
+      background-clip: text;
+    }
+    .whatsapp { color: #25D366; text-shadow: 0 0 12px #25D36666; }
+
+    @media (max-width: 480px) {
+      .card { padding: 36px 24px; }
+      h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Welcome woii, aku Dikaa</h1>
+    <p class="subtitle">langsung bae lah ya,mbok ana sing nggoleti tiktok&ig ku pencet bae,ngerti lah ya sing harus dipencet apane,terus juga nek ana sing pengen diomongna karo nyg ya gue nomore,okay!</p>
+
+    <div class="contact-item">
+      <div class="icon"><i class="fas fa-envelope"></i></div>
+      <a href="mailto:endol6242@gmail.com">endol6242@gmail.com</a>
+    </div>
+
+    <div class="contact-item">
+      <div class="icon"><i class="fas fa-phone"></i></div>
+      <a href="tel:+6281234567890">+62 831-8884-7140</a>
+    </div>
+
+    <div class="social-icons">
+      <a href="https://wa.me/6283188847140" target="_blank" class="social-btn whatsapp" title="Chat di WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://www.tiktok.com/@_iyadikaa?_r=1&_t=ZS-94NI2e4ljjp" target="_blank" class="social-btn tiktok">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a href="https://www.instagram.com/pwicccc___?igsh=MXRsZXdxcTJpZ3NhNA==" target="_blank" class="social-btn instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
